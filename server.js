@@ -2,6 +2,7 @@ const express = require("express");
 const cors = require("cors");
 const fs = require("fs");
 const path = require("path");
+const surveillanceRouter = require("./routes/surveillance");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -101,6 +102,9 @@ app.get("/api/analytics/:id.json", (req, res) => {
 app.get("/api/organization.json", (req, res) => {
   res.json(db.organization);
 });
+
+// ---- Disease Surveillance module (mocked DHIS2-style analytics data) ----
+app.use("/api/surveillance", surveillanceRouter);
 
 app.listen(PORT, () => {
   console.log(`DHIS2 mock backend running on http://localhost:${PORT}`);

@@ -1,0 +1,292 @@
+facility_id,facility_name,facility_level,district,region,ownership,latitude,longitude
+FAC0001,Ubungo Hospital 1,Hospital,Ubungo,Dar es Salaam,Government,-7.041,39.2009
+FAC0002,Kinondoni Hospital 2,Hospital,Kinondoni,Dar es Salaam,Government,-6.6719,39.3914
+FAC0003,Temeke Dispensary 3,Dispensary,Temeke,Dar es Salaam,Government,-6.885,39.3009
+FAC0004,Kinondoni Dispensary 4,Dispensary,Kinondoni,Dar es Salaam,Government,-7.0792,39.443
+FAC0005,Kinondoni Dispensary 5,Dispensary,Kinondoni,Dar es Salaam,Government,-7.1139,39.2719
+FAC0006,Kigamboni Health Center 6,Health Center,Kigamboni,Dar es Salaam,Government,-6.7839,39.0168
+FAC0007,Kigamboni Dispensary 7,Dispensary,Kigamboni,Dar es Salaam,Government,-6.6587,39.129
+FAC0008,Temeke Hospital 8,Hospital,Temeke,Dar es Salaam,Government,-6.9037,38.9377
+FAC0009,Kigamboni Hospital 9,Hospital,Kigamboni,Dar es Salaam,Private,-6.9618,39.3203
+FAC0010,Ubungo Health Center 10,Health Center,Ubungo,Dar es Salaam,Government,-6.7716,39.0276
+FAC0011,Kigamboni Dispensary 11,Dispensary,Kigamboni,Dar es Salaam,Private,-6.5121,39.3015
+FAC0012,Ubungo Dispensary 12,Dispensary,Ubungo,Dar es Salaam,Government,-6.6342,39.4863
+FAC0013,Temeke Health Center 13,Health Center,Temeke,Dar es Salaam,Private,-6.693,38.9172
+FAC0014,Kinondoni Dispensary 14,Dispensary,Kinondoni,Dar es Salaam,Private,-6.7179,38.8647
+FAC0015,Kinondoni Dispensary 15,Dispensary,Kinondoni,Dar es Salaam,Government,-7.1389,38.9709
+FAC0016,Kigamboni Dispensary 16,Dispensary,Kigamboni,Dar es Salaam,Government,-6.686,39.0153
+FAC0017,Ubungo Health Center 17,Health Center,Ubungo,Dar es Salaam,Government,-6.9146,39.3808
+FAC0018,Ilala Dispensary 18,Dispensary,Ilala,Dar es Salaam,Private,-6.6821,39.2561
+FAC0019,Ilala Dispensary 19,Dispensary,Ilala,Dar es Salaam,Government,-6.9568,39.0291
+FAC0020,Ilala Hospital 20,Hospital,Ilala,Dar es Salaam,Government,-6.518,39.3001
+FAC0021,Kinondoni Health Center 21,Health Center,Kinondoni,Dar es Salaam,Government,-6.7386,39.2031
+FAC0022,Kinondoni Dispensary 22,Dispensary,Kinondoni,Dar es Salaam,Government,-6.9459,38.8753
+FAC0023,Ubungo Dispensary 23,Dispensary,Ubungo,Dar es Salaam,Government,-6.4841,39.5261
+FAC0024,Kigamboni Hospital 24,Hospital,Kigamboni,Dar es Salaam,Government,-7.1316,39.5081
+FAC0025,Ilala Dispensary 25,Dispensary,Ilala,Dar es Salaam,NGO,-6.4679,39.4554
+FAC0026,Ubungo Dispensary 26,Dispensary,Ubungo,Dar es Salaam,Government,-6.5466,39.0801
+FAC0027,Ubungo Dispensary 27,Dispensary,Ubungo,Dar es Salaam,Government,-6.4871,39.3455
+FAC0028,Kigamboni Dispensary 28,Dispensary,Kigamboni,Dar es Salaam,Government,-6.7119,39.5513
+FAC0029,Ubungo Dispensary 29,Dispensary,Ubungo,Dar es Salaam,Government,-6.5282,39.3768
+FAC0030,Kigamboni Health Center 30,Health Center,Kigamboni,Dar es Salaam,Government,-6.8908,39.0638
+FAC0031,Temeke Health Center 31,Health Center,Temeke,Dar es Salaam,Private,-6.5354,39.4976
+FAC0032,Kigamboni Dispensary 32,Dispensary,Kigamboni,Dar es Salaam,Government,-6.5836,39.3133
+FAC0033,Ilala Health Center 33,Health Center,Ilala,Dar es Salaam,Private,-6.5194,39.0949
+FAC0034,Ilala Dispensary 34,Dispensary,Ilala,Dar es Salaam,Government,-6.7376,38.8835
+FAC0035,Kigamboni Dispensary 35,Dispensary,Kigamboni,Dar es Salaam,Government,-6.9418,39.2719
+FAC0036,Temeke Dispensary 36,Dispensary,Temeke,Dar es Salaam,Government,-6.5666,39.1104
+FAC0037,Temeke Dispensary 37,Dispensary,Temeke,Dar es Salaam,Government,-6.6034,39.0094
+FAC0038,Ilala Dispensary 38,Dispensary,Ilala,Dar es Salaam,Government,-7.1062,39.2302
+FAC0039,Temeke Dispensary 39,Dispensary,Temeke,Dar es Salaam,Government,-6.6341,39.5414
+FAC0040,Ubungo Dispensary 40,Dispensary,Ubungo,Dar es Salaam,Government,-6.5858,39.0479
+FAC0041,Meru Health Center 41,Health Center,Meru,Arusha,Government,-3.6079,36.3896
+FAC0042,Longido Dispensary 42,Dispensary,Longido,Arusha,Government,-3.6962,36.9736
+FAC0043,Arusha City Dispensary 43,Dispensary,Arusha City,Arusha,Government,-3.6712,36.461
+FAC0044,Karatu Hospital 44,Hospital,Karatu,Arusha,Government,-3.3752,36.793
+FAC0045,Monduli Dispensary 45,Dispensary,Monduli,Arusha,Government,-3.7035,36.7292
+FAC0046,Meru Dispensary 46,Dispensary,Meru,Arusha,Government,-3.4976,36.3973
+FAC0047,Monduli Dispensary 47,Dispensary,Monduli,Arusha,Government,-3.0512,36.4557
+FAC0048,Arusha City Dispensary 48,Dispensary,Arusha City,Arusha,Private,-3.1721,36.5754
+FAC0049,Karatu Dispensary 49,Dispensary,Karatu,Arusha,Government,-3.7033,36.9974
+FAC0050,Monduli Health Center 50,Health Center,Monduli,Arusha,Government,-3.7262,36.9864
+FAC0051,Monduli Dispensary 51,Dispensary,Monduli,Arusha,Government,-3.2581,36.7641
+FAC0052,Meru Hospital 52,Hospital,Meru,Arusha,NGO,-3.1299,36.7785
+FAC0053,Meru Health Center 53,Health Center,Meru,Arusha,Government,-3.3355,36.423
+FAC0054,Karatu Health Center 54,Health Center,Karatu,Arusha,Private,-3.2987,36.9073
+FAC0055,Meru Health Center 55,Health Center,Meru,Arusha,Government,-3.5451,36.4832
+FAC0056,Monduli Dispensary 56,Dispensary,Monduli,Arusha,Government,-3.3041,36.5686
+FAC0057,Monduli Health Center 57,Health Center,Monduli,Arusha,Government,-3.2598,36.5714
+FAC0058,Arusha City Dispensary 58,Dispensary,Arusha City,Arusha,Government,-3.2519,36.5768
+FAC0059,Monduli Hospital 59,Hospital,Monduli,Arusha,Government,-3.4443,37.0103
+FAC0060,Karatu Dispensary 60,Dispensary,Karatu,Arusha,Government,-3.3389,36.7361
+FAC0061,Longido Health Center 61,Health Center,Longido,Arusha,Government,-3.5619,36.7394
+FAC0062,Arusha City Health Center 62,Health Center,Arusha City,Arusha,Government,-3.5699,36.8089
+FAC0063,Arusha City Health Center 63,Health Center,Arusha City,Arusha,Government,-3.4725,36.707
+FAC0064,Karatu Dispensary 64,Dispensary,Karatu,Arusha,Government,-3.5286,36.403
+FAC0065,Karatu Dispensary 65,Dispensary,Karatu,Arusha,NGO,-3.1439,36.5814
+FAC0066,Meru Hospital 66,Hospital,Meru,Arusha,Government,-3.3991,36.6781
+FAC0067,Arusha City Dispensary 67,Dispensary,Arusha City,Arusha,Government,-3.3152,36.7206
+FAC0068,Meru Dispensary 68,Dispensary,Meru,Arusha,NGO,-3.19,36.4124
+FAC0069,Monduli Hospital 69,Hospital,Monduli,Arusha,NGO,-3.0397,36.3721
+FAC0070,Arusha City Health Center 70,Health Center,Arusha City,Arusha,Government,-3.2428,37.0111
+FAC0071,Arusha City Health Center 71,Health Center,Arusha City,Arusha,Private,-3.1301,36.9199
+FAC0072,Magu Dispensary 72,Dispensary,Magu,Mwanza,Private,-2.372,32.6244
+FAC0073,Nyamagana Dispensary 73,Dispensary,Nyamagana,Mwanza,NGO,-2.6044,32.8269
+FAC0074,Misungwi Health Center 74,Health Center,Misungwi,Mwanza,NGO,-2.1762,33.0949
+FAC0075,Ilemela Dispensary 75,Dispensary,Ilemela,Mwanza,Government,-2.3224,32.9584
+FAC0076,Ilemela Dispensary 76,Dispensary,Ilemela,Mwanza,Private,-2.7886,32.9123
+FAC0077,Magu Dispensary 77,Dispensary,Magu,Mwanza,Government,-2.827,32.6507
+FAC0078,Misungwi Dispensary 78,Dispensary,Misungwi,Mwanza,Government,-2.3442,32.9759
+FAC0079,Ilemela Hospital 79,Hospital,Ilemela,Mwanza,Government,-2.6664,33.1755
+FAC0080,Sengerema Dispensary 80,Dispensary,Sengerema,Mwanza,NGO,-2.8579,33.2464
+FAC0081,Misungwi Dispensary 81,Dispensary,Misungwi,Mwanza,Private,-2.497,33.2626
+FAC0082,Misungwi Dispensary 82,Dispensary,Misungwi,Mwanza,Government,-2.1879,32.9337
+FAC0083,Magu Dispensary 83,Dispensary,Magu,Mwanza,Government,-2.5482,33.0068
+FAC0084,Ilemela Dispensary 84,Dispensary,Ilemela,Mwanza,Private,-2.8346,32.7642
+FAC0085,Misungwi Hospital 85,Hospital,Misungwi,Mwanza,Private,-2.5474,33.0016
+FAC0086,Ilemela Dispensary 86,Dispensary,Ilemela,Mwanza,Government,-2.5418,32.8148
+FAC0087,Sengerema Dispensary 87,Dispensary,Sengerema,Mwanza,Government,-2.1843,33.2578
+FAC0088,Magu Health Center 88,Health Center,Magu,Mwanza,Government,-2.6497,33.1372
+FAC0089,Sengerema Health Center 89,Health Center,Sengerema,Mwanza,Government,-2.2288,33.1433
+FAC0090,Magu Hospital 90,Hospital,Magu,Mwanza,Government,-2.437,32.8603
+FAC0091,Misungwi Hospital 91,Hospital,Misungwi,Mwanza,Private,-2.8347,32.586
+FAC0092,Magu Dispensary 92,Dispensary,Magu,Mwanza,Private,-2.1753,32.6728
+FAC0093,Nyamagana Dispensary 93,Dispensary,Nyamagana,Mwanza,Government,-2.1875,33.157
+FAC0094,Ilemela Health Center 94,Health Center,Ilemela,Mwanza,Government,-2.576,32.7589
+FAC0095,Ilemela Dispensary 95,Dispensary,Ilemela,Mwanza,Private,-2.2974,33.2673
+FAC0096,Nyamagana Hospital 96,Hospital,Nyamagana,Mwanza,Government,-2.3281,33.2288
+FAC0097,Sengerema Health Center 97,Health Center,Sengerema,Mwanza,Government,-2.551,32.6579
+FAC0098,Nyamagana Hospital 98,Hospital,Nyamagana,Mwanza,Government,-2.7064,33.0377
+FAC0099,Mpwapwa Dispensary 99,Dispensary,Mpwapwa,Dodoma,Government,-6.0429,35.7658
+FAC0100,Mpwapwa Health Center 100,Health Center,Mpwapwa,Dodoma,Government,-5.9165,35.7879
+FAC0101,Bahi Dispensary 101,Dispensary,Bahi,Dodoma,Private,-6.2306,35.4954
+FAC0102,Mpwapwa Dispensary 102,Dispensary,Mpwapwa,Dodoma,Private,-6.0788,35.8945
+FAC0103,Bahi Dispensary 103,Dispensary,Bahi,Dodoma,Government,-6.5028,35.647
+FAC0104,Dodoma City Dispensary 104,Dispensary,Dodoma City,Dodoma,Government,-6.2068,36.0345
+FAC0105,Dodoma City Dispensary 105,Dispensary,Dodoma City,Dodoma,Government,-5.9644,35.6792
+FAC0106,Dodoma City Dispensary 106,Dispensary,Dodoma City,Dodoma,Private,-5.8483,35.5046
+FAC0107,Bahi Hospital 107,Hospital,Bahi,Dodoma,Government,-6.3322,35.723
+FAC0108,Dodoma City Hospital 108,Hospital,Dodoma City,Dodoma,Government,-6.2829,35.845
+FAC0109,Dodoma City Dispensary 109,Dispensary,Dodoma City,Dodoma,Government,-6.4228,35.4912
+FAC0110,Chamwino Dispensary 110,Dispensary,Chamwino,Dodoma,Government,-6.0644,35.5289
+FAC0111,Dodoma City Dispensary 111,Dispensary,Dodoma City,Dodoma,Private,-6.1812,35.8689
+FAC0112,Mpwapwa Dispensary 112,Dispensary,Mpwapwa,Dodoma,Government,-6.4844,35.5199
+FAC0113,Bahi Dispensary 113,Dispensary,Bahi,Dodoma,Government,-6.4509,35.486
+FAC0114,Chamwino Dispensary 114,Dispensary,Chamwino,Dodoma,Government,-6.258,35.754
+FAC0115,Kondoa Health Center 115,Health Center,Kondoa,Dodoma,Government,-5.9534,35.8411
+FAC0116,Bahi Dispensary 116,Dispensary,Bahi,Dodoma,Private,-5.8684,35.4444
+FAC0117,Mpwapwa Dispensary 117,Dispensary,Mpwapwa,Dodoma,Private,-5.9892,35.5308
+FAC0118,Bahi Dispensary 118,Dispensary,Bahi,Dodoma,Government,-6.1738,35.8344
+FAC0119,Mpwapwa Dispensary 119,Dispensary,Mpwapwa,Dodoma,Government,-5.9898,35.4273
+FAC0120,Chunya Dispensary 120,Dispensary,Chunya,Mbeya,Government,-8.6683,33.6355
+FAC0121,Kyela Dispensary 121,Dispensary,Kyela,Mbeya,Private,-9.0115,33.3888
+FAC0122,Rungwe Dispensary 122,Dispensary,Rungwe,Mbeya,Government,-9.1318,33.5056
+FAC0123,Kyela Health Center 123,Health Center,Kyela,Mbeya,Government,-8.8847,33.2741
+FAC0124,Kyela Dispensary 124,Dispensary,Kyela,Mbeya,Government,-9.0108,33.565
+FAC0125,Rungwe Dispensary 125,Dispensary,Rungwe,Mbeya,Government,-8.7436,33.5012
+FAC0126,Mbeya City Dispensary 126,Dispensary,Mbeya City,Mbeya,Government,-8.9943,33.347
+FAC0127,Mbeya City Health Center 127,Health Center,Mbeya City,Mbeya,Government,-9.0884,33.4596
+FAC0128,Kyela Dispensary 128,Dispensary,Kyela,Mbeya,NGO,-9.2541,33.2685
+FAC0129,Mbarali Dispensary 129,Dispensary,Mbarali,Mbeya,Government,-8.6638,33.1723
+FAC0130,Kyela Health Center 130,Health Center,Kyela,Mbeya,Government,-8.6698,33.1469
+FAC0131,Kyela Dispensary 131,Dispensary,Kyela,Mbeya,Government,-8.5613,33.7384
+FAC0132,Kyela Dispensary 132,Dispensary,Kyela,Mbeya,Private,-9.2557,33.7933
+FAC0133,Mbeya City Dispensary 133,Dispensary,Mbeya City,Mbeya,Government,-8.6848,33.6137
+FAC0134,Mbeya City Dispensary 134,Dispensary,Mbeya City,Mbeya,Government,-8.6724,33.2544
+FAC0135,Mbeya City Hospital 135,Hospital,Mbeya City,Mbeya,Government,-9.1197,33.6262
+FAC0136,Kyela Dispensary 136,Dispensary,Kyela,Mbeya,Government,-8.722,33.1719
+FAC0137,Mbarali Dispensary 137,Dispensary,Mbarali,Mbeya,NGO,-9.035,33.5265
+FAC0138,Mbeya City Dispensary 138,Dispensary,Mbeya City,Mbeya,Government,-8.8754,33.495
+FAC0139,Rungwe Dispensary 139,Dispensary,Rungwe,Mbeya,Government,-9.1979,33.208
+FAC0140,Rungwe Dispensary 140,Dispensary,Rungwe,Mbeya,Government,-8.9282,33.5351
+FAC0141,Rungwe Health Center 141,Health Center,Rungwe,Mbeya,Government,-8.6639,33.633
+FAC0142,Chunya Dispensary 142,Dispensary,Chunya,Mbeya,NGO,-8.5657,33.2543
+FAC0143,Kyela Dispensary 143,Dispensary,Kyela,Mbeya,Private,-8.7543,33.1445
+FAC0144,Rungwe Health Center 144,Health Center,Rungwe,Mbeya,Private,-8.734,33.6705
+FAC0145,Kyela Health Center 145,Health Center,Kyela,Mbeya,Government,-9.0944,33.5544
+FAC0146,Rungwe Hospital 146,Hospital,Rungwe,Mbeya,Government,-8.8476,33.5889
+FAC0147,Kilombero Dispensary 147,Dispensary,Kilombero,Morogoro,Government,-6.8496,37.5222
+FAC0148,Mvomero Health Center 148,Health Center,Mvomero,Morogoro,Government,-7.011,37.9409
+FAC0149,Kilosa Dispensary 149,Dispensary,Kilosa,Morogoro,Government,-6.539,37.7482
+FAC0150,Morogoro City Dispensary 150,Dispensary,Morogoro City,Morogoro,NGO,-6.7341,37.5456
+FAC0151,Mvomero Dispensary 151,Dispensary,Mvomero,Morogoro,Private,-6.7394,37.6846
+FAC0152,Ulanga Health Center 152,Health Center,Ulanga,Morogoro,Private,-7.0673,37.5294
+FAC0153,Morogoro City Dispensary 153,Dispensary,Morogoro City,Morogoro,Government,-7.15,37.7101
+FAC0154,Morogoro City Health Center 154,Health Center,Morogoro City,Morogoro,Private,-6.934,37.8861
+FAC0155,Ulanga Dispensary 155,Dispensary,Ulanga,Morogoro,Private,-7.0843,37.5893
+FAC0156,Morogoro City Health Center 156,Health Center,Morogoro City,Morogoro,Government,-7.013,37.8168
+FAC0157,Morogoro City Health Center 157,Health Center,Morogoro City,Morogoro,Government,-6.6877,37.6911
+FAC0158,Kilosa Dispensary 158,Dispensary,Kilosa,Morogoro,Government,-7.0464,37.9471
+FAC0159,Kilosa Dispensary 159,Dispensary,Kilosa,Morogoro,Government,-6.8501,37.9743
+FAC0160,Mvomero Dispensary 160,Dispensary,Mvomero,Morogoro,Government,-6.8194,37.7392
+FAC0161,Mvomero Dispensary 161,Dispensary,Mvomero,Morogoro,Private,-6.521,37.7068
+FAC0162,Mvomero Health Center 162,Health Center,Mvomero,Morogoro,Private,-6.6784,37.418
+FAC0163,Kilosa Dispensary 163,Dispensary,Kilosa,Morogoro,Government,-6.8766,37.8267
+FAC0164,Mvomero Hospital 164,Hospital,Mvomero,Morogoro,Private,-6.8579,37.3905
+FAC0165,Morogoro City Hospital 165,Hospital,Morogoro City,Morogoro,Private,-7.0862,37.9558
+FAC0166,Kilosa Health Center 166,Health Center,Kilosa,Morogoro,Government,-6.7596,37.5905
+FAC0167,Mvomero Dispensary 167,Dispensary,Mvomero,Morogoro,Government,-6.6115,37.3144
+FAC0168,Morogoro City Dispensary 168,Dispensary,Morogoro City,Morogoro,Government,-6.7973,37.9551
+FAC0169,Mvomero Dispensary 169,Dispensary,Mvomero,Morogoro,Government,-6.6572,37.6278
+FAC0170,Kilombero Dispensary 170,Dispensary,Kilombero,Morogoro,Government,-7.0749,37.4347
+FAC0171,Mvomero Dispensary 171,Dispensary,Mvomero,Morogoro,Government,-6.5331,37.5649
+FAC0172,Kilombero Dispensary 172,Dispensary,Kilombero,Morogoro,Government,-7.1643,37.7757
+FAC0173,Mvomero Dispensary 173,Dispensary,Mvomero,Morogoro,NGO,-7.0694,37.6014
+FAC0174,Pangani Dispensary 174,Dispensary,Pangani,Tanga,Government,-5.2096,38.9658
+FAC0175,Lushoto Dispensary 175,Dispensary,Lushoto,Tanga,Government,-4.8595,38.9934
+FAC0176,Muheza Dispensary 176,Dispensary,Muheza,Tanga,Government,-5.1549,39.3344
+FAC0177,Muheza Dispensary 177,Dispensary,Muheza,Tanga,Government,-4.9195,39.1182
+FAC0178,Korogwe Dispensary 178,Dispensary,Korogwe,Tanga,Government,-5.0714,39.2845
+FAC0179,Muheza Dispensary 179,Dispensary,Muheza,Tanga,Government,-5.3664,39.2761
+FAC0180,Tanga City Dispensary 180,Dispensary,Tanga City,Tanga,Private,-5.0507,39.3093
+FAC0181,Pangani Hospital 181,Hospital,Pangani,Tanga,Private,-4.8124,39.0344
+FAC0182,Pangani Dispensary 182,Dispensary,Pangani,Tanga,Government,-5.282,39.1027
+FAC0183,Tanga City Dispensary 183,Dispensary,Tanga City,Tanga,Government,-5.0207,39.37
+FAC0184,Korogwe Dispensary 184,Dispensary,Korogwe,Tanga,Government,-4.8556,39.4409
+FAC0185,Tanga City Dispensary 185,Dispensary,Tanga City,Tanga,Private,-4.7454,39.4099
+FAC0186,Tanga City Dispensary 186,Dispensary,Tanga City,Tanga,Government,-5.1925,38.8096
+FAC0187,Pangani Dispensary 187,Dispensary,Pangani,Tanga,Government,-4.8256,38.8347
+FAC0188,Lushoto Health Center 188,Health Center,Lushoto,Tanga,Government,-4.9265,39.3862
+FAC0189,Pangani Dispensary 189,Dispensary,Pangani,Tanga,Government,-4.8417,39.0029
+FAC0190,Pangani Dispensary 190,Dispensary,Pangani,Tanga,Private,-5.1777,39.2905
+FAC0191,Muheza Dispensary 191,Dispensary,Muheza,Tanga,Private,-5.2656,39.431
+FAC0192,Tanga City Health Center 192,Health Center,Tanga City,Tanga,Government,-5.0233,39.4386
+FAC0193,Pangani Dispensary 193,Dispensary,Pangani,Tanga,Government,-5.08,39.1075
+FAC0194,Tanga City Health Center 194,Health Center,Tanga City,Tanga,Government,-5.1375,38.9014
+FAC0195,Muheza Dispensary 195,Dispensary,Muheza,Tanga,Government,-5.3267,39.3792
+FAC0196,Tanga City Health Center 196,Health Center,Tanga City,Tanga,Government,-4.8435,39.1196
+FAC0197,Pangani Health Center 197,Health Center,Pangani,Tanga,Government,-5.3723,39.0325
+FAC0198,Tanga City Dispensary 198,Dispensary,Tanga City,Tanga,Government,-5.3447,38.8468
+FAC0199,Muheza Dispensary 199,Dispensary,Muheza,Tanga,Government,-4.9068,38.9243
+FAC0200,Lushoto Dispensary 200,Dispensary,Lushoto,Tanga,Government,-5.018,39.3355
+FAC0201,Tanga City Dispensary 201,Dispensary,Tanga City,Tanga,Private,-5.1239,38.9965
+FAC0202,Pangani Hospital 202,Hospital,Pangani,Tanga,Government,-5.3561,39.2885
+FAC0203,Muheza Dispensary 203,Dispensary,Muheza,Tanga,Private,-5.1133,39.3897
+FAC0204,Pangani Health Center 204,Health Center,Pangani,Tanga,Government,-4.7548,39.0265
+FAC0205,Buhigwe Hospital 205,Hospital,Buhigwe,Kigoma,Government,-5.0761,29.2984
+FAC0206,Kigoma City Dispensary 206,Dispensary,Kigoma City,Kigoma,Government,-5.1906,29.6241
+FAC0207,Buhigwe Dispensary 207,Dispensary,Buhigwe,Kigoma,Government,-4.687,29.3512
+FAC0208,Kigoma City Dispensary 208,Dispensary,Kigoma City,Kigoma,Government,-4.8798,29.7585
+FAC0209,Uvinza Dispensary 209,Dispensary,Uvinza,Kigoma,Government,-4.6532,29.8362
+FAC0210,Buhigwe Health Center 210,Health Center,Buhigwe,Kigoma,Government,-4.8134,29.5293
+FAC0211,Buhigwe Dispensary 211,Dispensary,Buhigwe,Kigoma,Private,-5.1308,29.9418
+FAC0212,Buhigwe Dispensary 212,Dispensary,Buhigwe,Kigoma,Government,-4.8473,29.8877
+FAC0213,Kibondo Health Center 213,Health Center,Kibondo,Kigoma,Private,-4.7655,29.7612
+FAC0214,Kibondo Health Center 214,Health Center,Kibondo,Kigoma,Government,-4.884,29.4314
+FAC0215,Kasulu Hospital 215,Hospital,Kasulu,Kigoma,NGO,-5.199,29.7705
+FAC0216,Kibondo Hospital 216,Hospital,Kibondo,Kigoma,Government,-4.829,29.9174
+FAC0217,Kasulu Dispensary 217,Dispensary,Kasulu,Kigoma,Government,-5.0185,29.9237
+FAC0218,Kibondo Hospital 218,Hospital,Kibondo,Kigoma,NGO,-4.8947,29.88
+FAC0219,Uvinza Health Center 219,Health Center,Uvinza,Kigoma,Government,-4.6464,29.3025
+FAC0220,Kasulu Dispensary 220,Dispensary,Kasulu,Kigoma,Government,-5.1422,29.3305
+FAC0221,Kibondo Health Center 221,Health Center,Kibondo,Kigoma,Government,-4.7193,29.3223
+FAC0222,Uvinza Dispensary 222,Dispensary,Uvinza,Kigoma,Government,-4.6731,29.4997
+FAC0223,Kibondo Dispensary 223,Dispensary,Kibondo,Kigoma,Private,-4.7955,29.4397
+FAC0224,Kigoma City Dispensary 224,Dispensary,Kigoma City,Kigoma,Private,-5.2117,29.8889
+FAC0225,Kigoma City Dispensary 225,Dispensary,Kigoma City,Kigoma,NGO,-4.6675,29.9752
+FAC0226,Uvinza Dispensary 226,Dispensary,Uvinza,Kigoma,Private,-4.9452,29.6125
+FAC0227,Buhigwe Dispensary 227,Dispensary,Buhigwe,Kigoma,Private,-4.5377,29.8144
+FAC0228,Buhigwe Dispensary 228,Dispensary,Buhigwe,Kigoma,Government,-4.7103,29.4437
+FAC0229,Kigoma City Dispensary 229,Dispensary,Kigoma City,Kigoma,Government,-5.0255,29.484
+FAC0230,Kigoma City Dispensary 230,Dispensary,Kigoma City,Kigoma,Government,-5.2141,29.968
+FAC0231,Buhigwe Dispensary 231,Dispensary,Buhigwe,Kigoma,Government,-4.7508,29.4294
+FAC0232,Muleba Health Center 232,Health Center,Muleba,Kagera,Government,-1.2726,32.1496
+FAC0233,Ngara Health Center 233,Health Center,Ngara,Kagera,Government,-1.052,32.1544
+FAC0234,Karagwe Health Center 234,Health Center,Karagwe,Kagera,Government,-1.4035,32.0485
+FAC0235,Muleba Dispensary 235,Dispensary,Muleba,Kagera,Private,-1.6004,31.4949
+FAC0236,Karagwe Dispensary 236,Dispensary,Karagwe,Kagera,Government,-1.0145,32.0403
+FAC0237,Bukoba Health Center 237,Health Center,Bukoba,Kagera,Government,-1.5332,31.8248
+FAC0238,Muleba Dispensary 238,Dispensary,Muleba,Kagera,Government,-1.5024,31.8227
+FAC0239,Karagwe Dispensary 239,Dispensary,Karagwe,Kagera,NGO,-1.0564,31.7864
+FAC0240,Karagwe Dispensary 240,Dispensary,Karagwe,Kagera,Government,-1.6602,32.0884
+FAC0241,Muleba Health Center 241,Health Center,Muleba,Kagera,Government,-1.4108,31.6531
+FAC0242,Biharamulo Dispensary 242,Dispensary,Biharamulo,Kagera,Government,-1.0881,31.4868
+FAC0243,Ngara Dispensary 243,Dispensary,Ngara,Kagera,NGO,-1.17,31.659
+FAC0244,Karagwe Dispensary 244,Dispensary,Karagwe,Kagera,Government,-1.1976,31.4961
+FAC0245,Ngara Dispensary 245,Dispensary,Ngara,Kagera,NGO,-1.608,32.0881
+FAC0246,Ngara Hospital 246,Hospital,Ngara,Kagera,Government,-1.0666,31.8233
+FAC0247,Bukoba Hospital 247,Hospital,Bukoba,Kagera,Government,-1.2211,31.8426
+FAC0248,Ngara Health Center 248,Health Center,Ngara,Kagera,Government,-1.3197,32.0697
+FAC0249,Karagwe Dispensary 249,Dispensary,Karagwe,Kagera,Government,-1.5723,31.6958
+FAC0250,Bukoba Dispensary 250,Dispensary,Bukoba,Kagera,NGO,-1.6105,31.9513
+FAC0251,Muleba Dispensary 251,Dispensary,Muleba,Kagera,Private,-1.0117,31.7878
+FAC0252,Karagwe Health Center 252,Health Center,Karagwe,Kagera,Government,-1.1106,31.622
+FAC0253,Bukoba Hospital 253,Hospital,Bukoba,Kagera,Government,-1.2953,31.9916
+FAC0254,Bukoba Dispensary 254,Dispensary,Bukoba,Kagera,Government,-1.6257,31.6905
+FAC0255,Ngara Dispensary 255,Dispensary,Ngara,Kagera,Government,-1.4209,31.4684
+FAC0256,Muleba Health Center 256,Health Center,Muleba,Kagera,Government,-1.4863,31.4749
+FAC0257,Karagwe Dispensary 257,Dispensary,Karagwe,Kagera,Private,-1.4101,31.5876
+FAC0258,Karagwe Health Center 258,Health Center,Karagwe,Kagera,Private,-1.563,32.0016
+FAC0259,Ngara Hospital 259,Hospital,Ngara,Kagera,Government,-1.1449,31.958
+FAC0260,Muleba Dispensary 260,Dispensary,Muleba,Kagera,Government,-1.6323,32.0587
+FAC0261,Kusini Unguja Health Center 261,Health Center,Kusini Unguja,Zanzibar,Government,-5.9851,38.8698
+FAC0262,Kaskazini Unguja Dispensary 262,Dispensary,Kaskazini Unguja,Zanzibar,Government,-6.1738,39.3919
+FAC0263,Kusini Unguja Health Center 263,Health Center,Kusini Unguja,Zanzibar,Government,-6.3244,39.5506
+FAC0264,Kusini Pemba Dispensary 264,Dispensary,Kusini Pemba,Zanzibar,Government,-6.4014,39.409
+FAC0265,Kaskazini Pemba Health Center 265,Health Center,Kaskazini Pemba,Zanzibar,Government,-6.4582,39.3289
+FAC0266,Kusini Unguja Health Center 266,Health Center,Kusini Unguja,Zanzibar,Government,-5.8503,38.9583
+FAC0267,Mjini Magharibi Dispensary 267,Dispensary,Mjini Magharibi,Zanzibar,NGO,-6.2221,39.2996
+FAC0268,Mjini Magharibi Dispensary 268,Dispensary,Mjini Magharibi,Zanzibar,Government,-5.8271,39.1391
+FAC0269,Kaskazini Pemba Health Center 269,Health Center,Kaskazini Pemba,Zanzibar,Government,-6.3667,38.8744
+FAC0270,Kusini Unguja Health Center 270,Health Center,Kusini Unguja,Zanzibar,Government,-5.9108,39.1838
+FAC0271,Mjini Magharibi Hospital 271,Hospital,Mjini Magharibi,Zanzibar,Government,-5.9079,39.3962
+FAC0272,Mjini Magharibi Health Center 272,Health Center,Mjini Magharibi,Zanzibar,Private,-5.9832,39.291
+FAC0273,Kusini Unguja Dispensary 273,Dispensary,Kusini Unguja,Zanzibar,Government,-5.8713,39.2843
+FAC0274,Kaskazini Unguja Health Center 274,Health Center,Kaskazini Unguja,Zanzibar,Government,-6.4338,38.9402
+FAC0275,Kusini Unguja Health Center 275,Health Center,Kusini Unguja,Zanzibar,Government,-6.3755,39.1967
+FAC0276,Kaskazini Unguja Dispensary 276,Dispensary,Kaskazini Unguja,Zanzibar,Government,-6.3276,39.4109
+FAC0277,Kaskazini Pemba Dispensary 277,Dispensary,Kaskazini Pemba,Zanzibar,Government,-6.5078,38.9033
+FAC0278,Kusini Pemba Dispensary 278,Dispensary,Kusini Pemba,Zanzibar,Government,-6.0959,39.0568
+FAC0279,Kaskazini Pemba Health Center 279,Health Center,Kaskazini Pemba,Zanzibar,Private,-5.97,38.8803
+FAC0280,Kusini Pemba Dispensary 280,Dispensary,Kusini Pemba,Zanzibar,Government,-6.3465,39.5433
+FAC0281,Mjini Magharibi Dispensary 281,Dispensary,Mjini Magharibi,Zanzibar,Government,-6.0832,39.3443
+FAC0282,Mjini Magharibi Dispensary 282,Dispensary,Mjini Magharibi,Zanzibar,Government,-6.2874,39.215
+FAC0283,Mjini Magharibi Dispensary 283,Dispensary,Mjini Magharibi,Zanzibar,Government,-6.4927,38.9076
+FAC0284,Kaskazini Unguja Dispensary 284,Dispensary,Kaskazini Unguja,Zanzibar,Government,-6.1186,39.3352
+FAC0285,Kusini Pemba Health Center 285,Health Center,Kusini Pemba,Zanzibar,Government,-6.3987,38.9258
+FAC0286,Mjini Magharibi Dispensary 286,Dispensary,Mjini Magharibi,Zanzibar,Government,-6.4938,39.5079
+FAC0287,Kusini Unguja Dispensary 287,Dispensary,Kusini Unguja,Zanzibar,Government,-6.0196,39.4623
+FAC0288,Kusini Pemba Health Center 288,Health Center,Kusini Pemba,Zanzibar,Private,-6.2783,39.423
+FAC0289,Kusini Pemba Dispensary 289,Dispensary,Kusini Pemba,Zanzibar,Private,-6.1326,39.4247
+FAC0290,Kaskazini Unguja Dispensary 290,Dispensary,Kaskazini Unguja,Zanzibar,Government,-6.1474,39.3647
+FAC0291,Kaskazini Pemba Dispensary 291,Dispensary,Kaskazini Pemba,Zanzibar,Government,-6.3429,38.9643

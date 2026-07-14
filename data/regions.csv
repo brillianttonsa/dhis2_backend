@@ -1,0 +1,101 @@
+region_id,region_name,district_name,ward_name,population,urban_rural_classification
+RG01,Dar es Salaam,Ilala,Ilala Ward 1,774921,Urban
+RG01,Dar es Salaam,Ilala,Ilala Ward 2,717480,Urban
+RG01,Dar es Salaam,Kinondoni,Kinondoni Ward 1,648554,Urban
+RG01,Dar es Salaam,Kinondoni,Kinondoni Ward 2,648547,Urban
+RG01,Dar es Salaam,Temeke,Temeke Ward 1,598163,Rural
+RG01,Dar es Salaam,Temeke,Temeke Ward 2,542845,Urban
+RG01,Dar es Salaam,Ubungo,Ubungo Ward 1,645486,Urban
+RG01,Dar es Salaam,Ubungo,Ubungo Ward 2,948753,Urban
+RG01,Dar es Salaam,Kigamboni,Kigamboni Ward 1,753629,Urban
+RG01,Dar es Salaam,Kigamboni,Kigamboni Ward 2,743234,Urban
+RG02,Arusha,Arusha City,Arusha City Ward 1,149322,Urban
+RG02,Arusha,Arusha City,Arusha City Ward 2,163612,Urban
+RG02,Arusha,Meru,Meru Ward 1,175813,Rural
+RG02,Arusha,Meru,Meru Ward 2,200415,Urban
+RG02,Arusha,Karatu,Karatu Ward 1,143707,Urban
+RG02,Arusha,Karatu,Karatu Ward 2,148360,Urban
+RG02,Arusha,Longido,Longido Ward 1,216940,Urban
+RG02,Arusha,Longido,Longido Ward 2,171335,Urban
+RG02,Arusha,Monduli,Monduli Ward 1,209164,Urban
+RG02,Arusha,Monduli,Monduli Ward 2,165114,Urban
+RG03,Mwanza,Nyamagana,Nyamagana Ward 1,286511,Urban
+RG03,Mwanza,Nyamagana,Nyamagana Ward 2,272589,Urban
+RG03,Mwanza,Ilemela,Ilemela Ward 1,466781,Rural
+RG03,Mwanza,Ilemela,Ilemela Ward 2,442033,Urban
+RG03,Mwanza,Sengerema,Sengerema Ward 1,229617,Rural
+RG03,Mwanza,Sengerema,Sengerema Ward 2,293824,Rural
+RG03,Mwanza,Magu,Magu Ward 1,253683,Urban
+RG03,Mwanza,Magu,Magu Ward 2,298291,Urban
+RG03,Mwanza,Misungwi,Misungwi Ward 1,259972,Rural
+RG03,Mwanza,Misungwi,Misungwi Ward 2,201840,Rural
+RG04,Dodoma,Dodoma City,Dodoma City Ward 1,253713,Urban
+RG04,Dodoma,Dodoma City,Dodoma City Ward 2,276580,Urban
+RG04,Dodoma,Bahi,Bahi Ward 1,224608,Rural
+RG04,Dodoma,Bahi,Bahi Ward 2,305281,Urban
+RG04,Dodoma,Chamwino,Chamwino Ward 1,342474,Urban
+RG04,Dodoma,Chamwino,Chamwino Ward 2,337269,Rural
+RG04,Dodoma,Kondoa,Kondoa Ward 1,309349,Urban
+RG04,Dodoma,Kondoa,Kondoa Ward 2,221116,Urban
+RG04,Dodoma,Mpwapwa,Mpwapwa Ward 1,167215,Rural
+RG04,Dodoma,Mpwapwa,Mpwapwa Ward 2,190116,Urban
+RG05,Mbeya,Mbeya City,Mbeya City Ward 1,186527,Urban
+RG05,Mbeya,Mbeya City,Mbeya City Ward 2,232301,Urban
+RG05,Mbeya,Rungwe,Rungwe Ward 1,183470,Rural
+RG05,Mbeya,Rungwe,Rungwe Ward 2,204525,Rural
+RG05,Mbeya,Mbarali,Mbarali Ward 1,193465,Rural
+RG05,Mbeya,Mbarali,Mbarali Ward 2,143228,Urban
+RG05,Mbeya,Kyela,Kyela Ward 1,315225,Rural
+RG05,Mbeya,Kyela,Kyela Ward 2,250010,Urban
+RG05,Mbeya,Chunya,Chunya Ward 1,174252,Rural
+RG05,Mbeya,Chunya,Chunya Ward 2,167531,Urban
+RG06,Morogoro,Morogoro City,Morogoro City Ward 1,340421,Urban
+RG06,Morogoro,Morogoro City,Morogoro City Ward 2,254774,Urban
+RG06,Morogoro,Kilosa,Kilosa Ward 1,209107,Rural
+RG06,Morogoro,Kilosa,Kilosa Ward 2,282955,Rural
+RG06,Morogoro,Kilombero,Kilombero Ward 1,270359,Urban
+RG06,Morogoro,Kilombero,Kilombero Ward 2,239351,Urban
+RG06,Morogoro,Mvomero,Mvomero Ward 1,222640,Urban
+RG06,Morogoro,Mvomero,Mvomero Ward 2,261364,Urban
+RG06,Morogoro,Ulanga,Ulanga Ward 1,337554,Rural
+RG06,Morogoro,Ulanga,Ulanga Ward 2,289035,Urban
+RG07,Tanga,Tanga City,Tanga City Ward 1,175892,Urban
+RG07,Tanga,Tanga City,Tanga City Ward 2,178974,Urban
+RG07,Tanga,Muheza,Muheza Ward 1,241318,Urban
+RG07,Tanga,Muheza,Muheza Ward 2,217180,Urban
+RG07,Tanga,Korogwe,Korogwe Ward 1,206694,Rural
+RG07,Tanga,Korogwe,Korogwe Ward 2,172455,Rural
+RG07,Tanga,Lushoto,Lushoto Ward 1,130494,Rural
+RG07,Tanga,Lushoto,Lushoto Ward 2,169356,Rural
+RG07,Tanga,Pangani,Pangani Ward 1,187248,Urban
+RG07,Tanga,Pangani,Pangani Ward 2,217030,Rural
+RG08,Kigoma,Kigoma City,Kigoma City Ward 1,196588,Urban
+RG08,Kigoma,Kigoma City,Kigoma City Ward 2,224740,Urban
+RG08,Kigoma,Kasulu,Kasulu Ward 1,166944,Rural
+RG08,Kigoma,Kasulu,Kasulu Ward 2,184047,Urban
+RG08,Kigoma,Kibondo,Kibondo Ward 1,224081,Rural
+RG08,Kigoma,Kibondo,Kibondo Ward 2,214782,Urban
+RG08,Kigoma,Uvinza,Uvinza Ward 1,297724,Urban
+RG08,Kigoma,Uvinza,Uvinza Ward 2,290695,Urban
+RG08,Kigoma,Buhigwe,Buhigwe Ward 1,225464,Urban
+RG08,Kigoma,Buhigwe,Buhigwe Ward 2,197932,Rural
+RG09,Kagera,Bukoba,Bukoba Ward 1,397916,Urban
+RG09,Kagera,Bukoba,Bukoba Ward 2,318488,Urban
+RG09,Kagera,Muleba,Muleba Ward 1,197973,Rural
+RG09,Kagera,Muleba,Muleba Ward 2,215671,Rural
+RG09,Kagera,Karagwe,Karagwe Ward 1,395163,Urban
+RG09,Kagera,Karagwe,Karagwe Ward 2,277227,Rural
+RG09,Kagera,Biharamulo,Biharamulo Ward 1,282227,Urban
+RG09,Kagera,Biharamulo,Biharamulo Ward 2,259426,Urban
+RG09,Kagera,Ngara,Ngara Ward 1,209316,Urban
+RG09,Kagera,Ngara,Ngara Ward 2,263515,Rural
+RG10,Zanzibar,Mjini Magharibi,Mjini Magharibi Ward 1,171121,Urban
+RG10,Zanzibar,Mjini Magharibi,Mjini Magharibi Ward 2,183637,Urban
+RG10,Zanzibar,Kaskazini Unguja,Kaskazini Unguja Ward 1,207375,Rural
+RG10,Zanzibar,Kaskazini Unguja,Kaskazini Unguja Ward 2,206723,Rural
+RG10,Zanzibar,Kusini Unguja,Kusini Unguja Ward 1,161525,Urban
+RG10,Zanzibar,Kusini Unguja,Kusini Unguja Ward 2,148823,Urban
+RG10,Zanzibar,Kaskazini Pemba,Kaskazini Pemba Ward 1,134818,Rural
+RG10,Zanzibar,Kaskazini Pemba,Kaskazini Pemba Ward 2,172723,Urban
+RG10,Zanzibar,Kusini Pemba,Kusini Pemba Ward 1,156162,Rural
+RG10,Zanzibar,Kusini Pemba,Kusini Pemba Ward 2,173455,Rural
